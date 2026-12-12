@@ -10,7 +10,6 @@ http://138.186.10.167:1337/announce
 http://140.235.237.23:6969/announce
 http://157.90.169.123/announce
 http://167.235.245.209/announce
-http://177.112.215.226:6969/announce
 http://178.162.242.56:6969/announce
 http://185.126.65.92:6969/announce
 http://194.247.183.66:6969/announce
@@ -23,12 +22,14 @@ http://211.75.205.188:6969/announce
 http://211.75.210.221/announce
 http://211.75.210.221:6969/announce
 http://23.81.36.29:6969/announce
+http://31.38.161.123:6969/announce
 http://43.250.54.126:6969/announce
 http://46.188.15.49:6969/announce
 http://51.68.122.172/announce
 http://51.68.122.172:80/announce
 http://82.192.67.238:6969/announce
 http://93.158.213.92:1337/announce
+http://93.88.129.16/announce
 http://alltorrents.net/bt/announce.php
 http://alltorrents.net/bt:80/announce.php
 http://alltorrents.net:80/bt/announce.php
@@ -89,7 +90,6 @@ http://opentracker.lain.moscow:6969/announce
 http://opentracker.xyz/announce
 http://opentracker.xyz:80/announce
 http://opentrackr.org:1337/announce
-http://retracker.joxnet.ru/announce
 http://retracker.joxnet.ru:80/announce
 http://retracker01-msk-virt.corbina.net/announce
 http://retracker01-msk-virt.corbina.net:80/announce
@@ -117,7 +117,6 @@ http://tracker-zhuqiy.dgj055.icu/announce
 http://tracker.004430.xyz:1337/announce
 http://tracker.23794.top:6969/announce
 http://tracker.ali213.net:8000/announce
-http://tracker.ali213.net:8080/announce
 http://tracker.anirena.com/announce
 http://tracker.anirena.com/b16a15d9a238d1f59178d3614b857290/announce
 http://tracker.anirena.com:80/announce
@@ -127,6 +126,7 @@ http://tracker.dhitechnical.com:6969/announce
 http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
 http://tracker.edkj.club:6969/announce
+http://tracker.etree.org:6969/announce
 http://tracker.gcvchp.com:2710/announce
 http://tracker.gigatorrents.ws:2710/announce
 http://tracker.internetwarriors.net:1337/announce
@@ -295,7 +295,6 @@ https://trackers.mlsub.net/announce
 https://trackers.mlsub.net:443/announce
 https://trakx.herokuapp.com/announce
 https://trakx.herokuapp.com:443/announce
-https://tycho.sytes.net/announce
 https://tycho.sytes.net:443/announce
 https://voxhost.fr/announce
 https://voxhost.fr:443/announce
