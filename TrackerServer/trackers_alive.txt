@@ -24,10 +24,14 @@ http://211.75.210.221:6969/announce
 http://23.81.36.29:6969/announce
 http://31.38.161.123:6969/announce
 http://43.250.54.126:6969/announce
+http://46.188.15.49:6969/announce
 http://51.68.122.172/announce
 http://51.68.122.172:80/announce
 http://82.192.67.238:6969/announce
 http://93.158.213.92:1337/announce
+http://all4nothin.net/announce
+http://all4nothin.net/announce.php
+http://all4nothin.net:80/announce.php
 http://alltorrents.net/bt/announce.php
 http://alltorrents.net/bt:80/announce.php
 http://alltorrents.net:80/bt/announce.php
@@ -84,10 +88,12 @@ http://open.demonii.si/announce
 http://open.touki.ru/announce
 http://open.touki.ru/announce.php
 http://open.touki.ru:80/announce.php
-http://open.tracker.cl:1337/announce
+http://opentracker.lain.moscow:6969/announce
 http://opentracker.xyz/announce
 http://opentracker.xyz:80/announce
 http://opentrackr.org:1337/announce
+http://retracker.joxnet.ru/announce
+http://retracker.joxnet.ru:80/announce
 http://retracker01-msk-virt.corbina.net/announce
 http://retracker01-msk-virt.corbina.net:80/announce
 http://siambit.com/announce.php
@@ -135,6 +141,7 @@ http://tracker.novaopcj.eu.org:6969/announce
 http://tracker.okade.pro:1337/announce
 http://tracker.opentrackr.org:1337/announce
 http://tracker.openzim.org/announce
+http://tracker.pcfreetime.com:6969/announce
 http://tracker.privateseedbox.xyz:2710/announce
 http://tracker.pussytorrents.org:3000/announce
 http://tracker.qu.ax:6969/announce
@@ -293,7 +300,6 @@ https://trackers.mlsub.net:443/announce
 https://trakx.herokuapp.com/announce
 https://trakx.herokuapp.com:443/announce
 https://tycho.sytes.net/announce
-https://tycho.sytes.net:443/announce
 https://voxhost.fr/announce
 https://voxhost.fr:443/announce
 https://w.wwwww.wtf/announce
