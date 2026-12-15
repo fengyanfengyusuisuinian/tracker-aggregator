@@ -29,6 +29,10 @@ http://51.68.122.172/announce
 http://51.68.122.172:80/announce
 http://82.192.67.238:6969/announce
 http://93.158.213.92:1337/announce
+http://93.88.129.16/announce
+http://all4nothin.net/announce
+http://all4nothin.net/announce.php
+http://all4nothin.net:80/announce.php
 http://alltorrents.net/bt/announce.php
 http://alltorrents.net/bt:80/announce.php
 http://alltorrents.net:80/bt/announce.php
@@ -86,10 +90,12 @@ http://open.touki.ru/announce
 http://open.touki.ru/announce.php
 http://open.touki.ru:80/announce.php
 http://open.tracker.cl:1337/announce
+http://openbittorrent.com/announce
 http://opentracker.lain.moscow:6969/announce
 http://opentracker.xyz/announce
 http://opentracker.xyz:80/announce
 http://opentrackr.org:1337/announce
+http://retracker.joxnet.ru/announce
 http://retracker.joxnet.ru:80/announce
 http://retracker01-msk-virt.corbina.net/announce
 http://retracker01-msk-virt.corbina.net:80/announce
@@ -127,7 +133,6 @@ http://tracker.dhitechnical.com:6969/announce
 http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
 http://tracker.edkj.club:6969/announce
-http://tracker.etree.org:6969/announce
 http://tracker.gcvchp.com:2710/announce
 http://tracker.gigatorrents.ws:2710/announce
 http://tracker.internetwarriors.net:1337/announce
@@ -137,6 +142,8 @@ http://tracker.minglong.org:8080/announce
 http://tracker.mywaifu.best:6969/announce
 http://tracker.novaopcj.eu.org:6969/announce
 http://tracker.okade.pro:1337/announce
+http://tracker.openbittorrent.com/announce
+http://tracker.openbittorrent.com:80/announce
 http://tracker.opentrackr.org:1337/announce
 http://tracker.openzim.org/announce
 http://tracker.privateseedbox.xyz:2710/announce
@@ -159,7 +166,6 @@ http://tracker.zhuqiy.dgj055.icu/announce
 http://tracker.zhuqiy.dgj055.icu:80/announce
 http://tracker1.itzmx.com:8080/announce
 http://tracker1.torrentino.com/announce
-http://tracker2.dler.com/announce
 http://tracker2.dler.org/announce
 http://tracker2.dler.org:80/announce
 http://tracker2.torrentino.com/announce
@@ -167,8 +173,6 @@ http://tracker3.dler.org:2710/announce
 http://tracker3.itzmx.com:6961/announce
 http://tracker3.itzmx.com:8080/announce
 http://tracker3.torrentino.com/announce
-http://trun.tom.ru/announce
-http://trun.tom.ru:80/announce
 http://www.arabp2p.net:2052/f5a1e35785c9f3885fd54f34b6e262b8/announce
 http://www.bitseduce.com/announce.php
 http://www.biztorrents.com/announce.php
@@ -209,7 +213,6 @@ https://carapax.net/announce
 https://carbon-bonsai-621.appspot.com/announce
 https://carbon-bonsai-621.appspot.com:443/announce
 https://docker-tracker-production.up.railway.app/announce
-https://edge-team.cc/announce
 https://edgev.duckdns.org:443/announce
 https://evening-badlands-6215.herokuapp.com/announce
 https://ht.therarbg.to:443/announce
@@ -221,10 +224,6 @@ https://t.213891.xyz/announce
 https://t.213891.xyz:443/announce
 https://t.btcland.xyz/announce
 https://t.btcland.xyz:443/announce
-https://t.zerg.pw/announce
-https://t.zerg.pw:443/announce
-https://t1.hloli.org/announce
-https://t1.hloli.org:443/announce
 https://t1.tokhmi.xyz/announce
 https://torrent.ubuntu.com/announce
 https://torrent.ubuntu.com:443/announce
@@ -235,13 +234,9 @@ https://tr.nyacat.pw/announce
 https://tr.nyacat.pw:443/announce
 https://tr.torland.ga/announce
 https://tr.torland.ga:443/announce
-https://track3r.site/announce
-https://track3r.site:443/announce
 https://tracker-zhuqiy.dgj055.icu/announce
 https://tracker.7471.top/announce
 https://tracker.7471.top:443/announce
-https://tracker.aburaya.live/announce
-https://tracker.aburaya.live:443/announce
 https://tracker.adgk.net:443/announce
 https://tracker.anibt.net/announce
 https://tracker.anibt.net:443/announce
@@ -251,17 +246,11 @@ https://tracker.bug38.com:443/announce
 https://tracker.foreverpirates.co/announce
 https://tracker.foreverpirates.co:443/announce
 https://tracker.gcrenwp.top:443/announce
-https://tracker.gcrreen.xyz/announce
 https://tracker.hdarea.club/announce
 https://tracker.imgoingto.icu/announce
 https://tracker.imgoingto.icu:443/announce
 https://tracker.iochimari.moe:443/announce
-https://tracker.jdx3.org/announce
-https://tracker.jdx3.org:443/announce
 https://tracker.keepfrds.com/announce
-https://tracker.kitaujisub.site/announce
-https://tracker.kitaujisub.site/announce.php?authkey=213|10003|j46n2q
-https://tracker.kitaujisub.site/announce.php?authkey=215|10003|j46n2q
 https://tracker.leechshield.link:443/announce
 https://tracker.lilithraws.org/announce
 https://tracker.lilithraws.org:443/announce
@@ -280,8 +269,6 @@ https://tracker.qingwapt.org/announce
 https://tracker.qingwapt.org:443/announce
 https://tracker.run.place:443/announce
 https://tracker.samcze.pl:443/announce
-https://tracker.shittyurl.org/announce
-https://tracker.shittyurl.org:443/announce
 https://tracker.torrentsnows.com/announce
 https://tracker.torrentsnows.com:443/announce
 https://tracker.tvgc.win/announce
@@ -298,8 +285,6 @@ https://trakx.herokuapp.com/announce
 https://trakx.herokuapp.com:443/announce
 https://voxhost.fr/announce
 https://voxhost.fr:443/announce
-https://w.wwwww.wtf/announce
-https://w.wwwww.wtf:443/announce
 https://www.wareztorrent.com/announce
 https://www.wareztorrent.com:443/announce
 https://x7x.up.railway.app/announce
