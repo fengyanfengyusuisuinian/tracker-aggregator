@@ -30,9 +30,6 @@ http://51.68.122.172:80/announce
 http://82.192.67.238:6969/announce
 http://93.158.213.92:1337/announce
 http://93.88.129.16/announce
-http://all4nothin.net/announce
-http://all4nothin.net/announce.php
-http://all4nothin.net:80/announce.php
 http://alltorrents.net/bt/announce.php
 http://alltorrents.net/bt:80/announce.php
 http://alltorrents.net:80/bt/announce.php
@@ -90,13 +87,11 @@ http://open.touki.ru/announce
 http://open.touki.ru/announce.php
 http://open.touki.ru:80/announce.php
 http://open.tracker.cl:1337/announce
-http://openbittorrent.com/announce
 http://opentracker.lain.moscow:6969/announce
 http://opentracker.xyz/announce
 http://opentracker.xyz:80/announce
 http://opentrackr.org:1337/announce
 http://retracker.joxnet.ru/announce
-http://retracker.joxnet.ru:80/announce
 http://retracker01-msk-virt.corbina.net/announce
 http://retracker01-msk-virt.corbina.net:80/announce
 http://siambit.com/announce.php
@@ -123,7 +118,6 @@ http://tracker-zhuqiy.dgj055.icu/announce
 http://tracker.004430.xyz:1337/announce
 http://tracker.23794.top:6969/announce
 http://tracker.ali213.net:8000/announce
-http://tracker.ali213.net:8080/announce
 http://tracker.anirena.com/announce
 http://tracker.anirena.com/b16a15d9a238d1f59178d3614b857290/announce
 http://tracker.anirena.com:80/announce
@@ -133,6 +127,7 @@ http://tracker.dhitechnical.com:6969/announce
 http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
 http://tracker.edkj.club:6969/announce
+http://tracker.etree.org:6969/announce
 http://tracker.gcvchp.com:2710/announce
 http://tracker.gigatorrents.ws:2710/announce
 http://tracker.internetwarriors.net:1337/announce
@@ -142,8 +137,6 @@ http://tracker.minglong.org:8080/announce
 http://tracker.mywaifu.best:6969/announce
 http://tracker.novaopcj.eu.org:6969/announce
 http://tracker.okade.pro:1337/announce
-http://tracker.openbittorrent.com/announce
-http://tracker.openbittorrent.com:80/announce
 http://tracker.opentrackr.org:1337/announce
 http://tracker.openzim.org/announce
 http://tracker.privateseedbox.xyz:2710/announce
@@ -166,6 +159,7 @@ http://tracker.zhuqiy.dgj055.icu/announce
 http://tracker.zhuqiy.dgj055.icu:80/announce
 http://tracker1.itzmx.com:8080/announce
 http://tracker1.torrentino.com/announce
+http://tracker2.dler.com/announce
 http://tracker2.dler.org/announce
 http://tracker2.dler.org:80/announce
 http://tracker2.torrentino.com/announce
@@ -173,6 +167,8 @@ http://tracker3.dler.org:2710/announce
 http://tracker3.itzmx.com:6961/announce
 http://tracker3.itzmx.com:8080/announce
 http://tracker3.torrentino.com/announce
+http://trun.tom.ru/announce
+http://trun.tom.ru:80/announce
 http://www.arabp2p.net:2052/f5a1e35785c9f3885fd54f34b6e262b8/announce
 http://www.bitseduce.com/announce.php
 http://www.biztorrents.com/announce.php
@@ -283,6 +279,8 @@ https://trackers.mlsub.net/announce
 https://trackers.mlsub.net:443/announce
 https://trakx.herokuapp.com/announce
 https://trakx.herokuapp.com:443/announce
+https://tycho.sytes.net/announce
+https://tycho.sytes.net:443/announce
 https://voxhost.fr/announce
 https://voxhost.fr:443/announce
 https://www.wareztorrent.com/announce
@@ -583,6 +581,7 @@ udp://t.overflow.biz:6969/announce
 udp://t.zerg.pw:1337/announce
 udp://t.zerg.pw:6969/announce
 udp://t1.itrus.su:1212/announce
+udp://t1.torrentstream.org:2710/announce
 udp://t2.itrus.su:1212/announce
 udp://tamas3.ynh.fr:6969/announce
 udp://thagoat.rocks:6969/announce
