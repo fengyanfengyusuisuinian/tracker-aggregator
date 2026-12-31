@@ -2,41 +2,100 @@ name: Sync Tracker
 
 on:
   schedule:
-    - cron: '0 5 * * *'   # 早 05:00（北京时间 13:00）
-    - cron: '0 13 * * *'  # 中 13:00（北京时间 21:00）
-    - cron: '0 21 * * *'  # 晚 21:00（次日 05:00）
+    # GitHub Actions 整点排队较多，错开 7 分钟；UTC+8 对应 13:07 / 21:07 / 次日 05:07
+    - cron: '7 5 * * *'
+    - cron: '7 13 * * *'
+    - cron: '7 21 * * *'
   workflow_dispatch:
+
+concurrency:
+  group: tracker-sync-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   sync:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    timeout-minutes: 30
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: requirements.txt
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests
+          python -m pip install -r requirements.txt
 
-      - name: Run Tracker aggregation
+      - name: Run tracker aggregation
+        env:
+          PYTHONUNBUFFERED: '1'
         run: python main.py
 
-      # 关键：强制提交所有新增 txt（含子目录）
-      - name: 强制提交所有 txt（含新增）
+      - name: Summarize results
+        if: always()
+        shell: bash
         run: |
+          {
+            echo "### Tracker Sync Summary"
+            echo ""
+            echo "| File | Lines |"
+            echo "| --- | ---: |"
+            for name in tracker.txt trackers_alive.txt trackers_merged.txt trackers_unverified.txt trackers_failed.txt sources_failed.txt; do
+              file="TrackerServer/$name"
+              if [ -f "$file" ]; then
+                count="$(wc -l < "$file" | tr -d ' ')"
+                echo "| \`$name\` | $count |"
+              fi
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Validate alive tracker list
+        run: |
+          if [ ! -s TrackerServer/tracker.txt ]; then
+            echo "::error::tracker.txt is empty; aborting to keep the previous list."
+            exit 1
+          fi
+
+      - name: Commit and push results
+        if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+        shell: bash
+        run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A                      # 跟踪所有新增/修改
-          git diff --cached --quiet && exit 0  # 无变化就跳过
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A -- 'TrackerServer/*.txt'
+          if git diff --cached --quiet; then
+            echo "No tracker output changes."
+            exit 0
+          fi
+
           git commit -m "chore: update tracker files"
-          git push
+
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "Pushed (attempt ${attempt})."
+              exit 0
+            fi
+            echo "Push failed (attempt ${attempt}); rebasing on origin/${GITHUB_REF_NAME}..."
+            if ! git pull --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}"; then
+              git rebase --abort || true
+              sleep $((attempt * 5))
+              continue
+            fi
+            sleep $((attempt * 3))
+          done
+
+          echo "Push failed after 3 attempts." >&2
+          exit 1
