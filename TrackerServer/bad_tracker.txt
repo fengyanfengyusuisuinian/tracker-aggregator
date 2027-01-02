@@ -1,22 +1,22 @@
 https://raw.githubusercontent.com/Lord1413/BitTorrent-trackers-list/main/trackers_bcudp.txt | HTTPError: HTTP Error 404: Not Found
-https://raw.githubusercontent.com/Lord1413/BitTorrent-trackers-list/main/trackers_bchttps.txt | HTTPError: HTTP Error 404: Not Found
 https://raw.githubusercontent.com/Lord1413/BitTorrent-trackers-list/main/trackers_bchttp.txt | HTTPError: HTTP Error 404: Not Found
-https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/ws.txt | HTTPError: HTTP Error 404: Not Found
+https://raw.githubusercontent.com/Lord1413/BitTorrent-trackers-list/main/trackers_bchttps.txt | HTTPError: HTTP Error 404: Not Found
 https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/https.txt | HTTPError: HTTP Error 404: Not Found
-https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/bchttp.txt | HTTPError: HTTP Error 404: Not Found
-https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/bchttps.txt | HTTPError: HTTP Error 404: Not Found
+https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/ws.txt | HTTPError: HTTP Error 404: Not Found
 https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/udp.txt | HTTPError: HTTP Error 404: Not Found
+https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/bchttp.txt | HTTPError: HTTP Error 404: Not Found
 https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/bcudp.txt | HTTPError: HTTP Error 404: Not Found
+https://raw.githubusercontent.com/XIU2/TrackersListCollection/master/bchttps.txt | HTTPError: HTTP Error 404: Not Found
 https://cdn.staticaly.com/gh/XIU2/TrackersListCollection/master/all.txt | RemoteDisconnected: Remote end closed connection without response
-https://cdn.jsdelivr.net/gh/XIU2/TrackersListCollection@master/bchttps.txt | HTTPError: HTTP Error 404: Not Found
-https://cdn.jsdelivr.net/gh/XIU2/TrackersListCollection@master/bcudp.txt | HTTPError: HTTP Error 404: Not Found
 https://cdn.jsdelivr.net/gh/XIU2/TrackersListCollection@master/bchttp.txt | HTTPError: HTTP Error 404: Not Found
-https://techspree.net/bcudp-list.txt | HTTPError: HTTP Error 500: Internal Server Error
-https://cdn.jsdelivr.net/gh/Lord1413/BitTorrent-trackers-list@main/trackers_bchttp.txt | HTTPError: HTTP Error 404: Not Found
-https://techspree.net/bchttp-list.txt | HTTPError: HTTP Error 500: Internal Server Error
-https://cdn.jsdelivr.net/gh/Lord1413/BitTorrent-trackers-list@main/trackers_bcudp.txt | HTTPError: HTTP Error 404: Not Found
+https://cdn.jsdelivr.net/gh/XIU2/TrackersListCollection@master/bchttps.txt | HTTPError: HTTP Error 404: Not Found
 https://cdn.jsdelivr.net/gh/Lord1413/BitTorrent-trackers-list@main/trackers_bchttps.txt | HTTPError: HTTP Error 404: Not Found
-https://www.torrenttrackerlist.com/bchttps.txt | HTTPError: HTTP Error 404: Not Found
 https://www.torrenttrackerlist.com/bcudp.txt | HTTPError: HTTP Error 404: Not Found
+https://www.torrenttrackerlist.com/bchttps.txt | HTTPError: HTTP Error 404: Not Found
+https://cdn.jsdelivr.net/gh/Lord1413/BitTorrent-trackers-list@main/trackers_bchttp.txt | HTTPError: HTTP Error 404: Not Found
+https://cdn.jsdelivr.net/gh/Lord1413/BitTorrent-trackers-list@main/trackers_bcudp.txt | HTTPError: HTTP Error 404: Not Found
 https://www.torrenttrackerlist.com/bchttp.txt | HTTPError: HTTP Error 404: Not Found
+https://techspree.net/bcudp-list.txt | HTTPError: HTTP Error 500: Internal Server Error
+https://techspree.net/bchttp-list.txt | HTTPError: HTTP Error 500: Internal Server Error
+https://cdn.jsdelivr.net/gh/XIU2/TrackersListCollection@master/bcudp.txt | HTTPError: HTTP Error 404: Not Found
 https://down.adysec.com/trackers_best.txt | TimeoutError: The read operation timed out
